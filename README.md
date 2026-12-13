@@ -1,5 +1,8 @@
 # ATAP — Agent Trust Attestation Protocol
 
+> **Moved to [TunnelMind/tm-oss](https://github.com/TunnelMind/tm-oss) at [`packages/atap/`](https://github.com/TunnelMind/tm-oss/tree/main/packages/atap).** This repo is kept read-only for history.
+> Still used from here until cutover: the Claude Code plugin marketplace (`/plugin marketplace add TunnelMind/atap`), the spec's Discussions and Issues, and the npm packages' repository links.
+
 > **Part of TunnelMind — a research house. Facts, not verdicts.**
 > Four lenses on one signed corpus: **Scry** (*who is attacking?*) · **Sigil** (*who can you trust?*) · **Tracker** (*who is watching?*) · **GhostRoute** (*where does traffic actually go?*). Exhibits return as Ed25519-signed receipts (RFC 8785 JCS) that verify offline without trusting TunnelMind; the same receipt is the foundation of the accountability kit for agents that spend money (public demo: [tunnelmind.ai/weather](https://tunnelmind.ai/weather)).
 > This repo serves: **the open protocol layer.** ATAP is Apache-2.0 / CC-BY-4.0; its witness-signed hash chains are a dialect of their own, beside Receipt v1, and back the cross-lens verdicts the Data API emits. See [tunnelmind.ai](https://tunnelmind.ai).
